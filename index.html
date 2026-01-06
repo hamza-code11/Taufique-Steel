@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taufique Steel</title>
+
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- w3 fontawsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/logo/logo.png">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <!-- TOP Nav -->
+        <div class="top-nav text-white d-none d-lg-block">
+            <div class="container">
+                <div class="row align-items-center py-2">
+
+                    <div class="col-lg-6 col-md-12 col-sm-12">
+                        <ul class="list-inline mb-0 d-flex flex-wrap">
+                            <li class="list-inline-item me-3">
+                                <i class="fa fa-phone me-2"></i> <small>0345-2552884</small>
+                            </li>
+                            <li class="list-inline-item me-3">
+                                <i class="fa fa-envelope me-2"></i> <small>taufique.steel@gmail.com</small>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-6 col-md-12 col-sm-12 text-end">
+                        <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-2"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Middle Nav -->
+        <nav class="navbar navbar-expand-md navbar-light  py-2 m-0 middle-nav">
+            <div class="container d-md-block">
+                <div class="row align-items-center d-flex align-items-center">
+                    <div class="col-lg-5 col-md-5 col-sm-12 d-flex align-items-center">
+                        <div class="brand d-flex align-items-center">
+                            <figure class="p-0 m-0 d-flex align-items-center">
+                                <img src="assets/logo/logo.png" class="w-25" alt="">
+                                <span class=""><strong>Taufique Steel</strong></span>
+                            </figure>
+
+                            <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                                aria-label="Toggle navigation">
+                                <i class="fa fa-bars py-1" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-6 col-md-6 col-sm-12 text-end d-none d-md-block">
+                        <div class="searchBox d-flex">
+                            <input class="w-100 searchInput border px-4" type="text" name="" placeholder="Search">
+                            <button class="searchButton border-0" href="#">
+                                <i class="fa fa-search p-3" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Bottom Nav -->
+        <nav class="navbar navbar-expand-md p-0 bottom-nav shadow-md" id="bottom-nav">
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav py-3 container">
+                    <li class="nav-item mx-4 active">
+                        <a class="nav-link text-white" href="#">Home</a>
+                    </li>
+                    <li class="nav-item mx-4">
+                        <a class="nav-link text-white" href="#about">About</a>
+                    </li>
+                    <li class="nav-item mx-4">
+                        <a class="nav-link text-white" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item mx-4">
+                        <a class="nav-link text-white" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item mx-4">
+                        <a class="nav-link text-white" href="#products">Products</a>
+                    </li>
+                    <li class="nav-item mx-4">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- hero section -->
+        <section class="hero p-0">
+            <div class="container-fluid position-relative p-0">
+                <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/hero/01.jpg" class="d-block w-100" height="750px" alt="slider01">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/hero/02.jpg" class="d-block w-100" height="750px" alt="slider02">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/hero/03.jpg" class="d-block w-100" height="750px" alt="slider03">
+                        </div>
+                    </div>
+                    <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button> -->
+                </div>
+
+                <div class="img-overlay"></div>
+                <!-- HERO CONTENT -->
+                <div class="hero-content">
+                    <h1>Taufique Steel</h1>
+                    <p>Strength, Quality & Reliability in Steel Manufacturing</p>
+                    <button class="btn bt-grad  text-white fw-light">Discover More</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- services section -->
+        <section class="services py-5" id="services">
+            <div class="conatiner-fluid mb-5">
+                <div class="container mb-5">
+                    <div class="row g-0 shadow">
+                        <div class="col-md-3 card-box">
+                            <div class="overlay d-flex">
+                                <a href="#">READ MORE →</a>
+                            </div>
+                            <i class="fa fa-gear"></i>
+                            <h5>Steel Manufacturing</h5>
+                            <p>High quality steel manufacturing with modern technology.</p>
+                        </div>
+                        <div class="col-md-3 card-box">
+                            <div class="overlay d-flex">
+                                <a href="#">READ MORE →</a>
+                            </div>
+                            <i class="fa fa-robot"></i>
+                            <h5>Automation</h5>
+                            <p>Automation solutions for steel production plants.</p>
+                        </div>
+
+                        <div class="col-md-3 card-box">
+                            <div class="overlay d-flex">
+                                <a href="#">READ MORE →</a>
+                            </div>
+                            <i class="fa fa-fire"></i>
+                            <h5>Steel Refining</h5>
+                            <p>Advanced refining processes ensuring quality and strength.</p>
+                        </div>
+
+                        <div class="col-md-3 card-box">
+                            <div class="overlay d-flex">
+                                <a href="#">READ MORE →</a>
+                            </div>
+                            <i class="fa fa-industry"></i>
+                            <h5>Construction</h5>
+                            <p>Industrial construction with expert engineering teams.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- about section -->
+        <section class="about mt-5 mb-5" id="about">
+            <div class="container-fluid mt-5">
+                <div class="container">
+                    <div class="row mb-4">
+                        <div class="col-lg-8 col-md-12 col-sm-12">
+                            <h2>Find Out More About Us</h2>
+                            <p>
+                                Our people are our biggest asset but the only way to unlock their potential is to invest
+                                in the right business systems that encourage innovation.
+                            </p>
+                        </div>
+                        <div class="col-lg-6 col-md-12 col-sm-12"></div>
+                    </div>
+                    <div class="row">
+
+                        <div class="col-lg-5 col-md-12 col-sm-12 justify-content-start m-0 p-0">
+                            <figure class="m-0 p-0">
+                                <img src="./assets/about/01.jpg" alt="" width="100%" height="606px">
+                            </figure>
+                        </div>
+
+                        <div class="col-lg-7 col-md-12 col-sm-12">
+                            <div class="row mb-4">
+                                <div class="content py-2">
+                                    <section class="container tab-section">
+                                        <!-- Tab Navigation -->
+                                        <ul class="nav nav-tabs custom-tabs flex-nowrap" id="aboutTabs" role="tablist">
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link active" data-bs-toggle="tab"
+                                                    data-bs-target="#why" type="button">
+                                                    Why Choose Us
+                                                </button>
+                                            </li>
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#mission"
+                                                    type="button">
+                                                    Mission & Vision
+                                                </button>
+                                            </li>
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#history"
+                                                    type="button">
+                                                    History
+                                                </button>
+                                            </li>
+
+                                            <li class="nav-item" role="presentation">
+                                                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#growth"
+                                                    type="button">
+                                                    Our Growth
+                                                </button>
+                                            </li>
+
+                                        </ul>
+
+                                        <!-- Tab Content -->
+                                        <div class="tab-content px-4">
+
+                                            <!-- Why Choose Us -->
+                                            <div class="tab-pane fade show active" id="why">
+                                                <p>
+                                                    At Tauique Steel, we combine advanced technology with years of
+                                                    expertise
+                                                    to deliver high-quality steel products.
+                                                    Our commitment to excellence, precision, and safety sets us apart in
+                                                    the
+                                                    steel manufacturing industry.
+                                                </p>
+                                            </div>
+
+                                            <!-- Mission & Vision -->
+                                            <div class="tab-pane fade" id="mission">
+                                                <p>
+                                                    <strong>Mission:</strong> To produce durable, high-grade steel
+                                                    solutions
+                                                    that empower construction and industry partners. <br>
+                                                    <strong>Vision:</strong> To be a leading steel manufacturing company
+                                                    recognized for innovation, reliability, and sustainable practices.
+                                                </p>
+                                            </div>
+
+                                            <!-- History -->
+                                            <div class="tab-pane fade" id="history">
+                                                <p>
+                                                    Founded in [Year], Tauique Steel has grown from a small local
+                                                    manufacturer into a trusted supplier serving numerous industries.
+                                                    Over the years, we have expanded our production facilities, adopted
+                                                    modern technologies, and built a strong reputation for quality.
+                                                </p>
+                                            </div>
+
+                                            <!-- Our Growth -->
+                                            <div class="tab-pane fade" id="growth">
+                                                <p>
+                                                    Through continuous innovation, strategic partnerships, and a
+                                                    commitment
+                                                    to excellence, Tauique Steel has steadily grown its market presence.
+                                                    Our customer base spans multiple sectors, and we continue to invest
+                                                    in
+                                                    research, technology, and workforce development to drive future
+                                                    growth.
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </section>
+                                </div>
+                            </div>
+
+                            <div class="row px-2 about-card">
+                                <div class="row mb-3">
+                                    <div class="col-lg-6 col-md-12 col-sm-12">
+                                        <div class="card mb-3 d-flex flex-column flex-sm-row align-items-center p-3">
+                                            <i class="fa fa-lightbulb fa-3x mb-3 mb-sm-0 me-sm-4"></i>
+                                            <div class="content">
+                                                <h5 class="fw-bold">Creative Ideas</h5>
+                                                <p>Innovative steel solutions carefully tailored for modern construction
+                                                    and growing industrial needs worldwide.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-12 col-sm-12">
+                                        <div class="card mb-3 d-flex flex-column flex-sm-row align-items-center p-3">
+                                            <i class="fa fa-hard-hat fa-3x mb-3 mb-sm-0 me-sm-4"></i>
+                                            <div class="content">
+                                                <h5 class="fw-bold">Safety First</h5>
+                                                <p>We prioritize safety in all processes, ensuring secure handling and
+                                                    high-quality production.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-lg-6 col-md-12 col-sm-12">
+                                        <div class="card mb-3 d-flex flex-column flex-sm-row align-items-center p-3">
+                                            <i class="fa fa-headset fa-3x mb-3 mb-sm-0 me-sm-4"></i>
+                                            <div class="content">
+                                                <h5 class="fw-bold">24/7 Support</h5>
+                                                <p>Our team is available round the clock to support clients and answer
+                                                    any queries.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-12 col-sm-12">
+                                        <div class="card mb-3 d-flex flex-column flex-sm-row align-items-center p-3">
+                                            <i class="fa fa-trophy fa-3x mb-3 mb-sm-0 me-sm-4"></i>
+                                            <div class="content">
+                                                <h5 class="fw-bold">Honorable Award</h5>
+                                                <p>Recognized for excellence in steel manufacturing and service quality
+                                                    in the industry.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- project section -->
+        <section class="project mb-5">
+            <div class="conatiner-fluid">
+                <div class="container">
+                    <div class="row py-5">
+                        <div class="col-lg-3 col-md-6 col-sm-12">
+                            <div class="card border-0 text-center mb-2 py-2">
+                                <h1>36</h1>
+                                <p>years experience</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12">
+                            <div class="card border-0 text-center mb-2 py-2">
+                                <h1>1580 +</h1>
+                                <p>happy customer</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12">
+                            <div class="card border-0 text-center mb-2 py-2">
+                                <h1>254</h1>
+                                <p>distributor</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-12">
+                            <div class="card border-0 text-center mb-2 py-2">
+                                <h1>46</h1>
+                                <p>factory industrial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- latest-projects section -->
+        <section class="latest-projects mt-5" id="projects">
+            <div class="container-fluid py-5">
+                <div class="container">
+                    <div class="row mb-4">
+                        <div class="col-lg-8 col-md-8 col-sm-12">
+                            <h2 class="fw-bold mb-3">Our Latest Projects</h2>
+                            <p>
+                                All functions including supply chain, value chain, project scheduling, manufacturing,
+                                services and spares,
+                                technology, R&D, etc. are integrated to give a complete solutions package.
+
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                            <div class="card justify-content-end align-items-start p-4 card-01">
+                                <h4>Industrial Steel Structure</h4>
+                                <p>
+                                    Heavy-duty steel structure designed and fabricated for industrial
+                                    operations, ensuring durability, load strength, and long-term
+                                    performance.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                            <div class="card justify-content-end align-items-start p-4 card-02">
+                                <h4>Warehouse Fabrication</h4>
+                                <p>
+                                    Complete warehouse steel fabrication including beams, columns,
+                                    and roofing framework built to international safety standards.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-sm-12 mb-4">
+                            <div class="card justify-content-end align-items-start p-4 card-03">
+                                <h4>Factory Shed Project</h4>
+                                <p>
+                                    Custom factory shed solution with precision engineering,
+                                    corrosion-resistant steel, and efficient space utilization.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-sm-12 mb-4 04">
+                            <div class="card justify-content-end align-items-start p-4 card-04">
+                                <h4>Structural Steel Works</h4>
+                                <p>
+                                    End-to-end structural steel work for commercial and industrial
+                                    sites, focusing on strength, accuracy, and timely execution.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact-US section -->
+        <section class="contact-us d-flex align-items-center">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-8 col-sm-12">
+                            <span><strong>DELIVERING INNOVATION</strong></span>
+                            <h1>Sustainability Goals</h1>
+                            <p>We are focused on building a long-term, sustainable business.</p>
+                        </div>
+                        <div class="col-lg-6 col-md-4 col-sm-12 d-flex align-items-center justify-content-end">
+                            <button class="btn bt-grad">CONTACT US TODAY</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- products section -->
+        <section class="steel-products py-5" id="products">
+            <div class="container">
+                <!-- Section Heading -->
+                <div class="row mb-4">
+                    <div class="col-lg-6 col-md-10 col-sm-12">
+                        <h2 class="fw-bold">Our Steel Products</h2>
+                        <p class="text-muted">
+                            High-quality galvanized steel products designed to meet industrial,
+                            commercial, and construction requirements across Pakistan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="row g-4">
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card h-100">
+                            <img src="assets/product/01.jpeg" class="img-fluid mb-1 rounded-top"
+                                alt="Galvanized Steel Sheets">
+                            <div class="card-body p-4">
+                                <h5>Cable Tray</h5>
+                                <p>
+                                    Galvanized steel cable trays designed for safe cable management in
+                                    industrial, commercial, and power distribution systems, ensuring
+                                    strength, ventilation, and long service life.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card h-100">
+                            <img src="assets/product/02.jpg" class="img-fluid mb-1 rounded-top"
+                                alt="Corrugated Steel Sheets">
+                            <div class="card-body p-4">
+                                <h5>Galvalume Steel Sheets</h5>
+                                <p>
+                                    Galvalume steel sheets with aluminum-zinc coating offering superior
+                                    corrosion resistance and heat reflectivity, ideal for roofing and
+                                    industrial applications.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card h-100">
+                            <img src="assets/product/03.jpg" class="img-fluid mb-1 rounded-top" alt="PPGI Steel Sheets">
+                            <div class="card-body p-4">
+                                <h5>PPGI Steel Sheets</h5>
+                                <p>
+                                    Pre-painted galvanized steel sheets used for wall cladding and roofing,
+                                    providing enhanced protection, color durability, and a modern
+                                    industrial appearance.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="product-card h-100">
+                            <img src="assets/product/04.jpg" class="img-fluid mb-1 rounded-top" alt="Steel Coils">
+                            <div class="card-body p-4">
+                                <h5>Steel Coils</h5>
+                                <p>
+                                    High-strength steel coils used in fabrication and manufacturing
+                                    processes, ensuring consistent quality, flexibility, and structural
+                                    reliability.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="row mb-4">
+                    <div class="col-lg-3 col-md-3 col-sm-12 text-center mx-auto">
+                        <button class="btn bt-grad">Discover More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact FORM -->
+        <section class="COMPLAINT-FORM contact-section" id="contact">
+            <div class="container-fluid mt-5">
+                <div class="container py-5">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-12 col-sm-12">
+                            <div class="row mb-4">
+                                <h2>Contact US</h2>
+                                <p>If You Have Any Query, Feel Free To Contact Us</p>
+                            </div>
+
+                            <div class="row mb-2">
+                                <div class="col-lg-6 col-md-6 col-sm-12 mb-2">
+                                    <input type="text" class="form-control p-2" placeholder="Full Name">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <input type="text" class="form-control p-2" placeholder="Address">
+                                </div>
+                            </div>
+
+                            <div class="row mb-2">
+                                <div class="col-lg-6 col-md-6 col-sm-12 mb-2">
+                                    <input type="text" class="form-control p-2" placeholder="Phone">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <input type="text" class="form-control p-2" placeholder="Email">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-lg-12 col-md-12 col-sm-12">
+                                    <textarea rows="8" class="form-control" placeholder="Type Your Msg.."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="row mb-4">
+                                <div class="col-lg-3 col-md-3 col-sm-12">
+                                    <button type="button" class="btn bt-grad">Submit Now</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-12 col-sm-12 d-flex flex-column justify-content-center text-center">
+                            <!-- Map (BOTTOM) -->
+                            <div class="map-container w-100">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.999818778769!2d67.00369567520015!3d24.863855777927014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e196e37f759%3A0xcbfe1fdddacbfcb3!2sTaufique%20Steel!5e0!3m2!1sen!2s!4v1767681933711!5m2!1sen!2s"
+                                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- testimonials section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container-fluid py-5">
+                <div class="container">
+
+                    <div class="row mb-4">
+                        <div class="col-lg-6 col-md-10 col-sm-12">
+                            <h2 class="fw-bold">What Our Clients Say</h2>
+                            <p>
+                                Trusted by industrial, commercial, and construction partners
+                                across Pakistan for quality steel solutions.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="row g-4">
+
+                        <!-- Testimonial 1 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="card shadow-sm rounded-3 h-100">
+                                <div class="quotes display-2 text-body-tertiary">
+                                    <i class="bi bi-quote"></i>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        "Taufique Steel has consistently provided us with high-quality
+                                        galvanized steel sheets. Their commitment to standards and
+                                        on-time delivery makes them a reliable partner."
+                                    </p>
+                                    <div class="d-flex align-items-center pt-3">
+                                        <img src="assets/testimonials/01.jpg" alt="Industrial client testimonial">
+                                        <div>
+                                            <h5 class="card-title fw-bold mb-0">Ahmed Raza</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="card shadow-sm rounded-3 h-100">
+                                <div class="quotes display-2 text-body-tertiary">
+                                    <i class="bi bi-quote"></i>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        "We sourced Galvalume and PPGI steel sheets for our warehouse project. The
+                                        material quality, excellent finish, and durability ensured outstanding
+                                        performance, exceeding our expectations."
+                                    </p>
+                                    <div class="d-flex align-items-center pt-3">
+                                        <img src="assets/testimonials/02.jfif" alt="Warehouse project client">
+                                        <div>
+                                            <h5 class="card-title fw-bold mb-0">Bilal Hussain</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="col-lg-4 col-md-6 col-sm-12">
+                            <div class="card shadow-sm rounded-3 h-100">
+                                <div class="quotes display-2 text-body-tertiary">
+                                    <i class="bi bi-quote"></i>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        "Taufique Steel’s premium steel coils and durable fabrication materials have
+                                        consistently helped us maintain unmatched consistency and structural strength
+                                        across multiple large-scale industrial projects."
+                                    </p>
+                                    <div class="d-flex align-items-center pt-3">
+                                        <img src="assets/testimonials/03.jfif" alt="Engineering services client">
+                                        <div>
+                                            <h5 class="card-title fw-bold mb-0">Usman Ali</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Clients section -->
+        <section class="clients-slider py-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-lg-6 col-md-10 col-sm-12">
+                        <h2 class="fw-bold">Our Clients</h2>
+                        <p>We are proud to collaborate with industry-leading companies across diverse sectors. Our
+                            clients trust us to deliver excellence and innovation in every project.</p>
+                    </div>
+
+                </div>
+                <div class="row slider-track">
+                    <!-- Original slides -->
+                    <div class="slide"><img src="assets/clients/sui_southern_gas_company_limited_logo.jfif"
+                            alt="Sui Southern Gas Company"></div>
+                    <div class="slide"><img src="assets/clients/soortyenterperises.png" alt="Soorty Enterprises">
+                    </div>
+                    <div class="slide"><img src="assets/clients/matcofoods.png" alt="Matco Foods"></div>
+                    <div class="slide"><img src="assets/clients/Pakistan Insulations Pvt Ltd.jfif"
+                            alt="Pakistan Insulations Pvt Ltd"></div>
+                    <div class="slide"><img src="assets/clients/Nescamp Services.jpg" alt="Nescamp Services"></div>
+                    <div class="slide"><img src="assets/clients/ASCO International.jfif" alt="ASCO International">
+                    </div>
+                    <div class="slide"><img src="assets/clients/Febricon Pvt Ltd.png" alt="Febricon Pvt Ltd"></div>
+                    <div class="slide"><img src="assets/clients/Koldkraft Pvt Ltd.png" alt="Koldkraft Pvt Ltd">
+                    </div>
+
+                    <!-- Duplicate slides for seamless scrolling -->
+                    <div class="slide"><img src="assets/clients/sui_southern_gas_company_limited_logo.jfif"
+                            alt="Sui Southern Gas Company"></div>
+                    <div class="slide"><img src="assets/clients/soortyenterperises.png" alt="Soorty Enterprises">
+                    </div>
+                    <div class="slide"><img src="assets/clients/matcofoods.png" alt="Matco Foods"></div>
+                    <div class="slide"><img src="assets/clients/Pakistan Insulations Pvt Ltd.jfif"
+                            alt="Pakistan Insulations Pvt Ltd"></div>
+                    <div class="slide"><img src="assets/clients/Nescamp Services.jpg" alt="Nescamp Services"></div>
+                    <div class="slide"><img src="assets/clients/ASCO International.jfif" alt="ASCO International">
+                    </div>
+                    <div class="slide"><img src="assets/clients/Febricon Pvt Ltd.png" alt="Febricon Pvt Ltd"></div>
+                    <div class="slide"><img src="assets/clients/Koldkraft Pvt Ltd.png" alt="Koldkraft Pvt Ltd">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container-fluid footer mt-5">
+            <div class="container py-5">
+
+                <div class="row justify-content-center g-4">
+
+                    <!-- ABOUT -->
+                    <div class="col-lg-3 col-md-12 col-sm-12" data-aos="fade-right" data-aos-duration="800">
+                        <h3><strong>Taufique Steel</strong></h3>
+                        <p class="mt-3">
+                            Founded by Mr. Muhammad Taufique and Mr. Muhammad Tasleem, Taufique Steel and
+                            Tasleem Steel have been supplying high-quality galvanized steel sheets across
+                            Pakistan for over 36 years. Known for durability and strict quality standards,
+                            we provide climate-suitable steel solutions that ensure long-lasting
+                            performance and cost efficiency.
+                        </p>
+
+                        <div class="social-icons mb-2">
+                            <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- QUICK LINKS -->
+                    <div class="col-lg-3 col-md-4 col-sm-12" data-aos="fade-up" data-aos-delay="100"
+                        data-aos-duration="800">
+                        <h3><strong>Quick Links</strong></h3>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a href="#about">About</a></li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a href="#services">Services</a></li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a href="#projects">Projects</a></li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a href="#products">Products</a>
+                        </li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a
+                                href="#testimonials">Testimonials</a>
+                        </li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> <a href="#contact">Contact Us</a></li>
+                    </div>
+
+                    <!-- CONTACT INFO -->
+                    <div class="col-lg-3 col-md-4 col-sm-12" data-aos="fade-up" data-aos-delay="200"
+                        data-aos-duration="800">
+                        <h3><strong>Contact Info</strong></h3>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> Plot # E-175, Phase-II Super Highway (
+                            Ahsanabad ) Karachi,</li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> Taufique.steel@gmail.com</li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> 0345-2552884</li>
+                        <li class="mx-2 mt-3"><i class="fa fa-chevron-right"></i> 24/7 Hours Service</li>
+                    </div>
+
+                    <!-- CONTACT INFO -->
+                    <div class="col-lg-3 col-md-4 col-sm-12" data-aos="fade-up" data-aos-delay="200"
+                        data-aos-duration="800">
+                        <h3><strong>Newsletter</strong></h3>
+                        <li class="mx-2 mt-3">
+                            <p>Subscribe to our Newsletter & Event right now to be updated.</p>
+                        </li>
+                        <li class="mx-2 mt-3">
+                            <div class="input-group">
+                                <input type="text" class="form-control"
+                                    aria-label="Dollar amount (with dot and two decimal places)">
+                                <span class="input-group-text">submit</span>
+                            </div>
+                        </li>
+                    </div>
+
+
+                </div>
+
+                <!-- DIVIDER -->
+                <div class="row justify-content-center mt-4">
+                    <div class="col-lg-10">
+                        <hr>
+                    </div>
+                </div>
+
+                <!-- BOTTOM TEXT -->
+                <div class="row justify-content-center g-4">
+                    <div class="col-lg-3 col-md-6 col-sm-12 text-center" data-aos="fade-in" data-aos-delay="100">
+                        Taufique Steel — All rights reserved 2026.
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12 text-center" data-aos="fade-in" data-aos-delay="200">
+                        Designed By Sibex Systems
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <button id="backToTop" class="btn back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.3/dist/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
+
+
+
+    <script>
+        window.addEventListener("scroll", function () {
+            const navbar = document.getElementById("bottom-nav");
+
+            if (window.scrollY > 100) {
+                navbar.classList.add("fixed");
+            } else {
+                navbar.classList.remove("fixed");
+            }
+        });
+    </script>
+
+    <script>
+        const backToTopBtn = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.style.display = "block";
+            } else {
+                backToTopBtn.style.display = "none";
+            }
+        });
+
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
